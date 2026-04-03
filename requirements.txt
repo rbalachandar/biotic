@@ -1,0 +1,13 @@
+# Biotic Requirements
+
+# HTTP client for LLM API calls
+httpx>=0.27.0
+
+# YAML configuration support
+pyyaml>=6.0
+
+# Visualization
+matplotlib>=3.5.0
+
+# For optional OpenAI client (if using OpenAI provider)
+openai>=1.0.0
